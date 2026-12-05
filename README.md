@@ -4,6 +4,7 @@
 [![Platform: Cardputer Zero ARM64](https://img.shields.io/badge/platform-Cardputer%20Zero%20ARM64-234b68.svg)](https://docs.m5stack.com/en/CardputerZero)
 [![Latest release](https://img.shields.io/github/v/release/gregweir/CWTrainerZero)](https://github.com/gregweir/CWTrainerZero/releases/latest)
 
+Copyright (c) 2026 Tartanleaf.com Inc.\
 Developed for Tartanleaf.com by Greg Weir VA1GW
 
 Offline Morse code practice for **M5Stack Cardputer Zero** (Linux/aarch64, Raspberry Pi CM0). This is not firmware for the ESP32 Cardputer or Cardputer ADV.
